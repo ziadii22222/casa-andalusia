@@ -1,0 +1,22 @@
+body {
+   background-color: rgb(247, 221, 187) ;
+}
+nav, footer {
+    background-color: rgba(153, 40, 40, 0.562);
+}
+
+h1 {
+    color: #6b5f35;
+}
+
+img {
+    height: 300px;
+}
+
+.card {
+    background-color: darksalmon;
+}
+
+h5, #card1 {
+    color: #121213;
+}
